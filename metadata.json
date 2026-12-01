@@ -1,0 +1,8 @@
+{
+  "name": "AstroHealth",
+  "description": "Real-time astronaut and Earth human health monitoring and mission wellness dashboard.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
